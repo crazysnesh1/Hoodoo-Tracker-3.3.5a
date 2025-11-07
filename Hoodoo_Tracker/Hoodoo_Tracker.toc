@@ -1,0 +1,5 @@
+## Interface: 30300
+## Title: Hoodoo Tracker
+## Notes: Отслеживает использование пульта Худовара/Tracks the use of the Khudovar remote
+## SavedVariablesPerCharacter: HoodooTracker_Settings
+Hoodoo_Tracker.lua
